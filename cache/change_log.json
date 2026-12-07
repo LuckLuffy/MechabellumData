@@ -264,5 +264,128 @@
         "new": "100"
       }
     ]
+  },
+  {
+    "version": "2.0.0.5",
+    "title": "Update 2.0.0.5",
+    "date": "2026-12-07T12:38:46.806232",
+    "status": "applied",
+    "changes": [
+      {
+        "unit": "百夫长",
+        "field": "攻击间隔",
+        "old": 0.8,
+        "new": 0.9
+      },
+      {
+        "unit": "百夫长",
+        "field": "攻击力",
+        "old": 1395,
+        "new": 1569
+      },
+      {
+        "unit": "深渊",
+        "field": "单体血量",
+        "old": 93747,
+        "new": 84372
+      },
+      {
+        "unit": "深渊",
+        "field": "攻击力",
+        "old": 5019,
+        "new": 4517
+      },
+      {
+        "unit": "弧光",
+        "field": "单体血量",
+        "old": 4813,
+        "new": 5294
+      },
+      {
+        "unit": "犀牛",
+        "field": "单体血量",
+        "old": 29385,
+        "new": 32323
+      },
+      {
+        "unit": "台风",
+        "field": "攻击力",
+        "old": 112,
+        "new": 123
+      },
+      {
+        "unit": "先知",
+        "field": "攻击力",
+        "old": 1348,
+        "new": 1483
+      },
+      {
+        "unit": "百夫长",
+        "field": "攻击力",
+        "old": 1635,
+        "new": 1840
+      },
+      {
+        "unit": "堡垒",
+        "field": "攻击力",
+        "old": 9315,
+        "new": 10433
+      },
+      {
+        "unit": "火神",
+        "field": "攻击力",
+        "old": 107,
+        "new": 117
+      },
+      {
+        "unit": "涡流",
+        "field": "攻击力",
+        "old": 1570,
+        "new": 1633,
+        "reason": "未收录单位（涡流）"
+      },
+      {
+        "unit": "兵工厂",
+        "field": "攻击力",
+        "old": 10765,
+        "new": 11842,
+        "reason": "未收录单位（兵工厂）"
+      },
+      {
+        "unit": "兵工厂",
+        "field": "单体血量",
+        "old": 159176,
+        "new": 175093,
+        "reason": "未收录单位（兵工厂）"
+      }
+    ]
+  },
+  {
+    "version": "2.1",
+    "title": "[Test Server] Update 2.1",
+    "date": "2026-12-07T12:38:46.806807",
+    "status": "test_server",
+    "changes": []
+  },
+  {
+    "version": "2.1",
+    "title": "Update 2.1",
+    "date": "2026-12-07T12:39:24.797921",
+    "status": "parse_failed",
+    "changes": []
+  },
+  {
+    "version": "2.1.0a",
+    "title": "Update 2.1.0a",
+    "date": "2026-12-07T12:39:26.100022",
+    "status": "no_changes",
+    "changes": []
+  },
+  {
+    "version": "2.1.0.2",
+    "title": "Update 2.1.0.2",
+    "date": "2026-12-07T12:39:27.437764",
+    "status": "no_changes",
+    "changes": []
   }
 ]
